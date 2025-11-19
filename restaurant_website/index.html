@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Restaurant</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+  <h1>Delicious Restaurant</h1>
+  <button id="darkToggle">Toggle Dark Mode</button>
+</header>
+
+<section class="hero">
+  <img src="https://images.unsplash.com/photo-1604908177522-432d97ee4f32" alt="Restaurant Food" />
+</section>
+
+<section class="menu">
+  <h2>Today's Menu</h2>
+  <div id="rotatingMenu"></div>
+</section>
+
+<section class="booking">
+  <h2>Book a Table</h2>
+  <form id="tableForm">
+    <input type="text" placeholder="Your Name" required />
+    <input type="number" placeholder="People" required />
+    <button type="submit">Book Now</button>
+  </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

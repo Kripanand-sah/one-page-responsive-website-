@@ -1,0 +1,6 @@
+
+body { font-family: Arial; margin: 0; padding: 0; }
+header { display: flex; justify-content: space-between; padding: 20px; background: #f8f8f8; }
+.hero img { width: 100%; height: auto; }
+.menu, .booking { padding: 20px; }
+.dark { background: #121212; color: #fff; }
